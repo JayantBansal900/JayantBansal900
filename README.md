@@ -139,9 +139,6 @@ const jayant = {
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=JayantBansal900&theme=tokyonight&hide_border=true&border_radius=10" alt="Streak"/>
 </p>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=JayantBansal900&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph"/>
-</p>
 
 <!-- ============================== CONNECT ============================== -->
 ## 🤝 Let's connect
